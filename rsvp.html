@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="mr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अनुकूल उत्तर - वर्षा & नरेंद्र</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&family=Tiro+Devanagari+Marathi:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">वर्षा & नरेंद्र</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">घर</a></li>
+                <li><a href="invitation.html" class="nav-link">आमंत्रण</a></li>
+                <li><a href="gallery.html" class="nav-link">गॅलरी</a></li>
+                <li><a href="events.html" class="nav-link">कार्यक्रम</a></li>
+                <li><a href="rsvp.html" class="nav-link active">अनुकूल उत्तर</a></li>
+                <li><a href="contact.html" class="nav-link">संपर्क</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- RSVP Section -->
+    <section style="background: white; padding: 80px 20px; min-height: calc(100vh - 200px);">
+        <div class="container">
+            <h2 class="section-title">अनुकूल उत्तर</h2>
+
+            <div style="max-width: 600px; margin: 0 auto;">
+                <p style="text-align: center; color: var(--text-dark); font-size: 1.1rem; margin-bottom: 40px;">
+                    कृपया खालील फॉर्मचे भरून आपल्या उपस्थितीची माहिती द्या.
+                </p>
+
+                <form id="rsvpForm" style="background: var(--light-bg); padding: 40px; border-radius: 15px;">
+                    <div class="form-group">
+                        <label for="name">आपले नाव *</label>
+                        <input type="text" id="name" name="name" required placeholder="पूर्ण नाव टाका">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">मोबाइल क्रमांक *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="१० अंकी असा क्रमांक">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">ईमेल</label>
+                        <input type="email" id="email" name="email" placeholder="आपल्या ईमेलचा पता">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="relation">संबंध *</label>
+                        <select id="relation" name="relation" required>
+                            <option value="">निवडा</option>
+                            <option value="family">कुटुंब सदस्य</option>
+                            <option value="friend">मित्र</option>
+                            <option value="colleague">सहकर्मी</option>
+                            <option value="acquaintance">परिचित</option>
+                            <option value="other">अन्य</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">अतिथींची संख्या (आपणासह) *</label>
+                        <input type="number" id="guests" name="guests" required min="1" max="10" placeholder="१ ते १०">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="attending">आप उपस्थित राहणार का? *</label>
+                        <select id="attending" name="attending" required>
+                            <option value="">निवडा</option>
+                            <option value="yes">होय, मी उपस्थित राहीन</option>
+                            <option value="no">न, मी उपस्थित राहू शकत नाही</option>
+                            <option value="maybe">हो, कदाचित उपस्थित राहीन</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dietary">आहारसंबंधी विशेष आवश्यकता</label>
+                        <select id="dietary" name="dietary">
+                            <option value="">निवडा</option>
+                            <option value="veg">शुद्ध शाकाहारी</option>
+                            <option value="non-veg">मांसाहारी</option>
+                            <option value="vegan">व्हेगन</option>
+                            <option value="gluten-free">ग्लुटन-फ्री</option>
+                            <option value="other">अन्य</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">संदेश किंवा टिप्पण्या</label>
+                        <textarea id="message" name="message" placeholder="आपल्या प्रेमाची व्यक्त करा..."></textarea>
+                    </div>
+
+                    <div style="background: #FEF3C7; border: 2px solid var(--gold); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                        <p style="font-size: 0.9rem; color: var(--text-dark);">
+                            ⚠️ <strong>महत्वाचे:</strong> कृपया सर्व आवश्यक माहिती * सह भरा.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+                        ✓ अनुकूल उत्तर सबमिट करा
+                    </button>
+                </form>
+
+                <div id="successMessage" style="display: none; background: #D1FAE5; border: 2px solid #10B981; padding: 20px; border-radius: 10px; text-align: center; margin-top: 20px;">
+                    <p style="color: #059669; font-size: 1.1rem; font-weight: 600;">✓ धन्यवाद!</p>
+                    <p style="color: var(--text-dark); margin-top: 10px;">आपल्या अनुकूल उत्तरासाठी धन्यवाद. आपल्या उपस्थितीची प्रतीक्षा आहे!</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px; padding: 40px; background: var(--light-bg); border-radius: 15px;">
+                <h3 style="color: var(--crimson); font-family: 'Tiro Devanagari Marathi', serif; font-size: 1.5rem; margin-bottom: 20px;">संपर्क माहिती</h3>
+                <p style="color: var(--text-dark); font-size: 1rem; margin: 10px 0;">
+                    <strong>दिनांक:</strong> १४ मे २०२६
+                </p>
+                <p style="color: var(--text-dark); font-size: 1rem; margin: 10px 0;">
+                    <strong>स्थळ:</strong> दिघी कोळीवाडा, ता. श्रीवर्धन, जि. रायगड
+                </p>
+                <p style="color: var(--text-dark); font-size: 1rem; margin: 10px 0;">
+                    <strong>वेळ:</strong> दुपारी १२:३५
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>वर्षा & नरेंद्र</h4>
+                    <p>शुभविवाह २०२६</p>
+                </div>
+                <div class="footer-section">
+                    <h4>त्वरित लिंक</h4>
+                    <ul>
+                        <li><a href="index.html">घर</a></li>
+                        <li><a href="invitation.html">आमंत्रण</a></li>
+                        <li><a href="gallery.html">गॅलरी</a></li>
+                        <li><a href="rsvp.html">अनुकूल उत्तर</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>शुभ मंगल</h4>
+                    <p>🙏 आपल्या शुभ आगमनाची मनापासून प्रतीक्षा आहे 🙏</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; २०२६ वर्षा & नरेंद्र। सर्व हक्क राखीव।</p>
+                <p style="font-size: 0.9rem; opacity: 0.7;">शुभ मंगल सावधान ❈</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                relation: document.getElementById('relation').value,
+                guests: document.getElementById('guests').value,
+                attending: document.getElementById('attending').value,
+                dietary: document.getElementById('dietary').value,
+                message: document.getElementById('message').value,
+                timestamp: new Date().toLocaleString('mr-IN')
+            };
+
+            // Save to localStorage
+            const existingRSVPs = JSON.parse(localStorage.getItem('weddingrsvps')) || [];
+            existingRSVPs.push(formData);
+            localStorage.setItem('weddingrsvps', JSON.stringify(existingRSVPs));
+
+            // Show success message
+            document.getElementById('rsvpForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+
+            // Log to console for demonstration
+            console.log('RSVP Data:', formData);
+            console.log('All RSVPs:', existingRSVPs);
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
